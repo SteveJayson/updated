@@ -1,0 +1,111 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    background-color: skyblue;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header button {
+    background: white;
+    color: black;
+    border: none;
+    padding: 8px 15px;
+    margin: 0 5px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+main {
+    padding: 20px;
+    min-height: 300px;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+.product {
+    border: 1px solid #000;
+    padding: 15px;
+    margin: 20px auto;
+    max-width: 300px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.product img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+/* Buttons */
+.add-btn { background: blue; color: white; }
+.buy-btn { background: green; color: white; }
+.cart button { background: red; color: white; }
+.buy-all { background: green; color: white; }
+
+/* Cart */
+.cart {
+    position: fixed;
+    top: 0;
+    right: -300px;
+    width: 262px;
+    height: 100%;
+    background: white;
+    box-shadow: -2px 0 5px rgba(0,0,0,0.3);
+    padding: 20px;
+    transition: right 0.3s ease;
+    z-index: 1000;
+    overflow-y: auto;
+}
+.cart.open { right: 0; }
+
+/* Cart Toggle */
+.cart-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: orange;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 5px;
+    z-index: 1100;
+}
+
+/* Hover effects */
+header button:hover {
+    background: #333;
+    color: white;
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+.product button:hover {
+    opacity: 0.8;
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+.cart-toggle:hover {
+    background: darkorange;
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+}
+
+.cart button:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
